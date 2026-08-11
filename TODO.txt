@@ -1,0 +1,21 @@
+Crea una cli python per navigare in database sqlite, lo script sarà installabie tramite pipx install . 
+di seguito i parametri
+
+#elenca tutte le tabelle del file file.db
+sqlitenav.py tables file.db
+
+
+#elenca tutte le colonne con il tipo di una particolare tabella
+sqlitenav.py columns file.db --table table1
+
+
+
+#elenca tutte le righe una particolare tabella
+sqlitenav.py rows file.db --table table1
+
+
+#elenca le righe di una particolare tabella selezionando solo alcune colonne
+sqlitenav.py rows file.db --table table1 --columns col1,col2,col3
+
+
+lo script deve essere tutto in inglese. Scrivi un file README.md con la descrizione dello script (sempre in inglese). Serve anche un .gitignore
